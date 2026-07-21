@@ -1,2 +1,11 @@
-# Auto detect text files and perform LF normalization
+# 默认自动检测文本文件并做换行规范化
 * text=auto
+
+# ⚠️ PowerShell 脚本必须保留 UTF-8 BOM：
+#   PS 5.1 在中文 Windows 下默认 GBK 读 ps1 文件，无 BOM 会让中文注释乱码
+#   引发诡异语法错误（详见 docs/02-踩坑记录.md 坑 8）
+#   所以 ps1 文件必须按二进制处理，禁止 git 改字节
+*.ps1 binary
+
+# JSON 配置文件必须无 BOM（JSON 规范不允许 BOM）
+*.json text eol=lf

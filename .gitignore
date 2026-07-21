@@ -1,0 +1,22 @@
+# 运行时产物（hook 探针生成）
+.hook-trace.log
+.hook-trace.log.raw
+.hook-trace.log.raw.bak
+.hook-boot.log
+.hook-trace.fallback.log
+
+# install.ps1 写入的备份标记（含本机绝对路径，不入库）
+.last-backup
+
+# 临时调试脚本（点开头的临时文件）
+.tmp-*
+
+# Node
+node_modules/
+*.log
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
